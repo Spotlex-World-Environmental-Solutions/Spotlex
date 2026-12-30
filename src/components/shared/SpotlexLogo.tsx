@@ -6,11 +6,13 @@ import { useState } from 'react';
 interface SpotlexLogoProps {
   logoSrc?: string;
   height?: number;
+  decorative?: boolean;
 }
 
 export function SpotlexLogo({
   logoSrc = '/Spotlex-World-Logo.png',
   height = 44,
+  decorative = false,
 }: SpotlexLogoProps) {
   const [imgFailed, setImgFailed] = useState(false);
 
@@ -18,7 +20,7 @@ export function SpotlexLogo({
     return (
       <Image
         src={logoSrc}
-        alt="Spotlex World Environmental Solutions Logo"
+        alt={decorative ? '' : 'Spotlex World Environmental Solutions Logo'}
         width={180}
         height={46}
         className="brand-logo-img"

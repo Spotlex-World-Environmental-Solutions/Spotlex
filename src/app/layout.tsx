@@ -12,14 +12,14 @@ import './globals.css';
 
 const poppins = Poppins({
   subsets: ['latin'],
-  weight: ['400', '500', '600', '700', '800'],
+  weight: ['500', '600', '700'],
   variable: '--font-poppins',
   display: 'swap',
 });
 
 const openSans = Open_Sans({
   subsets: ['latin'],
-  weight: ['400', '600', '700'],
+  weight: ['400', '600'],
   variable: '--font-open-sans',
   display: 'swap',
 });
@@ -30,15 +30,8 @@ export const viewport: Viewport = {
   themeColor: '#0e4d29',
 };
 
-const resolvedLogoPath = resolveMediaSlot('logo').src;
-
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  icons: {
-    icon: [{ url: resolvedLogoPath, type: 'image/png' }],
-    shortcut: [resolvedLogoPath],
-    apple: [{ url: resolvedLogoPath, type: 'image/png' }],
-  },
   title: {
     default: 'Spotlex World – Environmental Solutions, Waste & Cleaning Services in Jos, Nigeria',
     template: '%s | Spotlex World Environmental Solutions',

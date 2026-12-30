@@ -83,9 +83,36 @@ export default function AboutPage() {
             </div>
           </div>
 
-          <Link href="/contact#quote" className="btn btn-primary">
-            Request Site Assessment
-          </Link>
+          <div className="mv-grid">
+            <div className="info-panel">
+              <h3>Our Mission</h3>
+              <p style={{ marginBottom: 0 }}>{COMPANY.mission}</p>
+            </div>
+            <div className="info-panel">
+              <h3>Our Vision</h3>
+              <p style={{ marginBottom: 0 }}>{COMPANY.vision}</p>
+            </div>
+          </div>
+
+          <p style={{ marginBottom: 16 }}>
+            We are committed to sustainability and environmental responsibility, using recycled or
+            upcycled materials wherever possible and continuously reducing our environmental impact.
+            As part of our corporate social responsibility, a share of our profits funds five
+            community programs under the{' '}
+            <Link href="/clean-culture-club" className="text-link">
+              Clean Culture Club
+            </Link>{' '}
+            — Conference, Clinic, Campaign, Club, and Contest.
+          </p>
+
+          <div className="hero-cta-group">
+            <Link href="/contact#quote" className="btn btn-primary">
+              Request Site Assessment
+            </Link>
+            <Link href="/clean-culture-club" className="btn btn-outline-green">
+              Explore Clean Culture Club
+            </Link>
+          </div>
         </div>
       </section>
     </>

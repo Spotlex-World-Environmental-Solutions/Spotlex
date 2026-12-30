@@ -92,7 +92,7 @@ export function FloatingNavbar({ logoSrc }: FloatingNavbarProps) {
         >
           <div className="header-inner">
             <Link href="/" className="brand" aria-label="Spotlex World Home">
-              <SpotlexLogo logoSrc={logoSrc} height={42} />
+              <SpotlexLogo logoSrc={logoSrc} height={42} decorative />
             </Link>
 
             <nav className="nav-menu" aria-label="Primary Navigation">
@@ -115,7 +115,7 @@ export function FloatingNavbar({ logoSrc }: FloatingNavbarProps) {
 
             <div className="header-actions">
               <Link href="/contact#quote" className="btn btn-primary btn-header-cta btn-hide-mobile">
-                Get a Quote
+                Request a Quote
               </Link>
               <a
                 href={COMPANY.subdomains.portalUrl}
@@ -153,7 +153,7 @@ export function FloatingNavbar({ logoSrc }: FloatingNavbarProps) {
         >
           <div className="mobile-drawer" id="mobileDrawerNav">
             <div className="mobile-drawer-header">
-              <SpotlexLogo logoSrc={logoSrc} height={36} />
+              <SpotlexLogo logoSrc={logoSrc} height={36} decorative />
               <button
                 type="button"
                 className="mobile-toggle"
@@ -212,7 +212,7 @@ export function FloatingNavbar({ logoSrc }: FloatingNavbarProps) {
                 className="btn btn-primary"
                 onClick={() => setOpenAtPath(null)}
               >
-                Get a Free Site Quote
+                Request a Quote
               </Link>
               <a
                 href={COMPANY.subdomains.portalUrl}

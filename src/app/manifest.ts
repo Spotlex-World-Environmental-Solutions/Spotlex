@@ -13,8 +13,8 @@ export default function manifest(): MetadataRoute.Manifest {
     theme_color: '#0e4d29',
     icons: [
       {
-        src: '/Spotlex-World-Logo.png',
-        sizes: 'any',
+        src: '/icon.png',
+        sizes: '192x192',
         type: 'image/png',
       },
     ],

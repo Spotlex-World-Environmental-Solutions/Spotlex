@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { COMPANY } from '@/data/company';
 import { SpotlexLogo } from '@/components/shared/SpotlexLogo';
 import { TownCrierEmbed } from '@/components/shared/TownCrierEmbed';
+import { SocialIcon } from '@/components/shared/Icons';
 
 interface FooterProps {
   logoSrc: string;
@@ -16,7 +17,7 @@ export function Footer({ logoSrc }: FooterProps) {
         <div className="footer-grid">
           <div className="footer-brand-col">
             <Link href="/" className="footer-brand-logo" aria-label="Spotlex World Home">
-              <SpotlexLogo logoSrc={logoSrc} height={38} />
+              <SpotlexLogo logoSrc={logoSrc} height={38} decorative />
             </Link>
             <p>
               {COMPANY.tagline}. Delivering environmental management, sanitation, waste compliance,
@@ -26,6 +27,20 @@ export function Footer({ logoSrc }: FooterProps) {
             <p style={{ color: '#9fb0a6', fontSize: '12.5px' }}>
               Mon–Fri: 8:00 AM – 5:00 PM &bull; Sat: 8:00 AM – 2:00 PM
             </p>
+            <div className="social-links footer-socials" aria-label="Spotlex World social media">
+              {COMPANY.socials.map((social) => (
+                <a
+                  key={social.label}
+                  href={social.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="social-link"
+                  aria-label={social.label}
+                >
+                  <SocialIcon label={social.label} size={16} />
+                </a>
+              ))}
+            </div>
           </div>
 
           <div className="footer-col">
@@ -56,6 +71,9 @@ export function Footer({ logoSrc }: FooterProps) {
             </p>
             <p>
               Email: <a href={COMPANY.contact.emailHref}>{COMPANY.contact.email}</a>
+            </p>
+            <p>
+              Alt Email: <a href={COMPANY.contact.secondaryEmailHref}>{COMPANY.contact.secondaryEmail}</a>
             </p>
             <p style={{ marginTop: 12 }}>
               <a

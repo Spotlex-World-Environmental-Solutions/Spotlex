@@ -3,6 +3,7 @@ import { COMPANY } from '@/data/company';
 import { buildBreadcrumbJsonLd } from '@/lib/seo/jsonld';
 import { SubpageHero } from '@/components/sections/SubpageHero';
 import { QuoteForm } from '@/components/sections/QuoteForm';
+import { SocialIcon } from '@/components/shared/Icons';
 
 export const metadata: Metadata = {
   title: 'Contact & Request a Quote | Rayfield, Jos',
@@ -70,7 +71,8 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
               <li>
                 <strong>Email</strong>
                 <span>
-                  <a href={COMPANY.contact.emailHref}>{COMPANY.contact.email}</a>
+                  <a href={COMPANY.contact.emailHref}>{COMPANY.contact.email}</a> /{' '}
+                  <a href={COMPANY.contact.secondaryEmailHref}>{COMPANY.contact.secondaryEmail}</a>
                 </span>
               </li>
               <li>
@@ -78,6 +80,21 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
                 <span>Mon–Fri: 8:00 AM – 5:00 PM &bull; Sat: 8:00 AM – 2:00 PM</span>
               </li>
             </ul>
+
+            <div className="social-links contact-socials" aria-label="Spotlex World social media">
+              {COMPANY.socials.map((social) => (
+                <a
+                  key={social.label}
+                  href={social.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="social-link"
+                  aria-label={social.label}
+                >
+                  <SocialIcon label={social.label} size={16} />
+                </a>
+              ))}
+            </div>
 
             <div className="map-card">
               <div className="map-frame-wrap" style={{ height: 280 }}>

@@ -119,8 +119,8 @@ export function QuoteForm({ initialServiceSlug, sourcePage = '/' }: QuoteFormPro
 
   return (
     <div className="quote-box" id="quote">
-      <h3>Request Your Tailored Site Quote</h3>
-      <p>Zero obligation. Receive scoping details and pricing within 24 hours.</p>
+      <h3>Request a Site Quote</h3>
+      <p>Share a few details and receive scoping notes and pricing within 24 hours.</p>
 
       <form onSubmit={handleSubmit}>
         {/* Honeypot anti-spam field */}

@@ -144,7 +144,6 @@ export function CollapsibleHeroCard({
                 src={backdropSrc}
                 alt=""
                 fill
-                priority
                 sizes="100vw"
                 style={{ objectFit: 'cover' }}
               />

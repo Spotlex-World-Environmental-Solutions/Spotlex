@@ -27,6 +27,7 @@ export function buildOrganizationGraph() {
         legalName: COMPANY.legalName,
         url: SITE_URL,
         logo: `${SITE_URL}/Spotlex-World-Logo.png`,
+        sameAs: COMPANY.socials.map((social) => social.href),
         telephone: COMPANY.contact.primaryPhoneDisplay,
         email: COMPANY.contact.email,
         foundingDate: String(COMPANY.foundedYear),

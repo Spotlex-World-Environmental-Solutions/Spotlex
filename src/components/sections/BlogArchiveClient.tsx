@@ -22,11 +22,10 @@ export function BlogArchiveClient({ posts }: { posts: BlogPost[] }) {
 
   return (
     <>
-      <div className="filter-pill-bar" role="tablist" aria-label="Filter articles by category">
+      <div className="filter-pill-bar" role="group" aria-label="Filter articles by category">
         <button
           type="button"
-          role="tab"
-          aria-selected={selectedCategory === 'all'}
+          aria-pressed={selectedCategory === 'all'}
           className={`filter-pill ${selectedCategory === 'all' ? 'active' : ''}`}
           onClick={() => setSelectedCategory('all')}
         >
@@ -36,8 +35,7 @@ export function BlogArchiveClient({ posts }: { posts: BlogPost[] }) {
           <button
             key={cat.slug}
             type="button"
-            role="tab"
-            aria-selected={selectedCategory === cat.slug}
+            aria-pressed={selectedCategory === cat.slug}
             className={`filter-pill ${selectedCategory === cat.slug ? 'active' : ''}`}
             onClick={() => setSelectedCategory(cat.slug)}
           >

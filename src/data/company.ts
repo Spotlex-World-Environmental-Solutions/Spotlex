@@ -6,6 +6,17 @@ export const COMPANY = {
   fullName: 'Spotlex World Environmental Solutions',
   legalName: 'Spotlex World Environmental Solution Ltd',
   tagline: 'Leading a Clean Culture in Your Interest',
+  mission:
+    'To raise environmental consciousness through advocacy, with excellent and cost-effective environmental management service delivery.',
+  vision:
+    'To be the leading provider of environmental management solutions that protect our planet and create a sustainable future for all.',
+  socials: [
+    { label: 'Facebook', href: 'https://www.facebook.com/spotlexworld' },
+    { label: 'X (Twitter)', href: 'https://twitter.com/spotlexworld1' },
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/spotlexworld/' },
+    { label: 'YouTube', href: 'https://www.youtube.com/channel/UCV9GXg0UZ91S74sDnwtB8jA' },
+    { label: 'Instagram', href: 'https://www.instagram.com/spotlexworld/' },
+  ],
   foundedYear: 2001,
   yearsActiveLabel: '25+',
   address: {
@@ -32,6 +43,8 @@ export const COMPANY = {
       'https://wa.me/2348032097795?text=Hello%20Spotlex%20World%2C%20I%20would%20like%20to%20request%20a%20service%20quote.',
     email: 'customercare@spotlexworld.com',
     emailHref: 'mailto:customercare@spotlexworld.com',
+    secondaryEmail: 'spotlexworld@gmail.com',
+    secondaryEmailHref: 'mailto:spotlexworld@gmail.com',
     mapsSearchUrl:
       'https://www.google.com/maps/search/?api=1&query=1+Dagwom+Du+Way+Fwavwei+Rayfield+Jos+Plateau+State+Nigeria',
     mapsEmbedUrl:

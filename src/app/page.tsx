@@ -41,16 +41,15 @@ export default async function HomePage() {
         <div className="container">
           <div className="dark-cta">
             <div>
-              <h2>Eliminate environmental fines &amp; sanitation downtime—starting today.</h2>
+              <h2>Compliance-ready sanitation, handled before it becomes a problem.</h2>
               <p>
-                Book a zero-obligation 24-hour site assessment or speak directly with our Rayfield
-                dispatch desk.
+                Book a 24-hour site assessment or speak directly with our Rayfield dispatch desk.
               </p>
             </div>
             <div className="dark-cta-actions">
               <div className="dark-cta-btn-row">
                 <Link className="btn btn-accent" href="/contact#quote">
-                  Get a Free 24h Quote
+                  Request a Site Assessment
                 </Link>
                 <a className="btn btn-ghost-dark" href={COMPANY.contact.primaryPhoneHref}>
                   Call {COMPANY.contact.localPhoneDisplay}

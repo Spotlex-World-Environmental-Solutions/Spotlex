@@ -27,10 +27,10 @@ export function HeroStage({ heroMedia, backdropMedia }: HeroStageProps) {
 
           <div className="hero-cta-group">
             <Link href="/contact#quote" className="btn btn-accent">
-              Get a Free Site Quote
+              Request a Quote
             </Link>
             <Link href="/services" className="btn btn-outline">
-              Explore 9 Service Lines
+              Explore Services
             </Link>
           </div>
 
