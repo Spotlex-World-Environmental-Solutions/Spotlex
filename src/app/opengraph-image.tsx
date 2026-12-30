@@ -35,7 +35,7 @@ export default function OpenGraphImage() {
               fontWeight: 600,
             }}
           >
-            Jos &amp; Plateau State, Nigeria &bull; Est. {COMPANY.foundedYear}
+            {`Jos & Plateau State, Nigeria • Est. ${COMPANY.foundedYear}`}
           </div>
           <div style={{ fontSize: 22, fontWeight: 700, color: '#a3e635' }}>
             {COMPANY.contact.primaryPhoneDisplay}
@@ -47,8 +47,7 @@ export default function OpenGraphImage() {
             {COMPANY.fullName}
           </div>
           <div style={{ fontSize: 28, color: '#e6f4eb', lineHeight: 1.35, maxWidth: '920px' }}>
-            {COMPANY.tagline} — Commercial Cleaning, Waste Compliance, Fumigation, Septic &amp;
-            Environmental Audits.
+            {`${COMPANY.tagline} — Commercial Cleaning, Waste Compliance, Fumigation, Septic & Environmental Audits.`}
           </div>
         </div>
 
