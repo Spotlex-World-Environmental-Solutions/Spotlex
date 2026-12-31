@@ -627,38 +627,6 @@ textarea:focus-visible,
   gap: 12px;
 }
 
-.hero-trust-list {
-  margin-top: 24px;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 20px;
-  align-items: center;
-}
-
-.hero-trust-item {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  font-size: 13px;
-  font-weight: 600;
-  color: #eef9f2;
-}
-
-.hero-trust-check {
-  width: 17px;
-  height: 17px;
-  border-radius: 999px;
-  background: rgba(163, 230, 53, 0.2);
-  border: 1px solid rgba(220, 246, 178, 0.65);
-  color: var(--on-dark-accent);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 10px;
-  font-weight: 700;
-  flex: none;
-}
-
 .breadcrumbs {
   display: flex;
   flex-wrap: wrap;
@@ -666,6 +634,64 @@ textarea:focus-visible,
   font-size: 12.5px;
   color: var(--on-dark-accent);
   margin-bottom: 12px;
+}
+
+.trust-ribbon-section {
+  padding: 16px 0 0;
+}
+
+.trust-ribbon {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-xs);
+  overflow: hidden;
+}
+
+.trust-ribbon-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  border-right: 1px solid var(--border-subtle);
+  text-align: left;
+}
+
+.trust-ribbon-item:last-child {
+  border-right: none;
+}
+
+.trust-ribbon-check {
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: var(--primary-light);
+  border: 1px solid var(--border-chip);
+  color: var(--primary-dark);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+  flex: none;
+}
+
+.trust-ribbon-value {
+  display: block;
+  font-family: var(--font-poppins), sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--dark-surface);
+}
+
+.trust-ribbon-label {
+  display: block;
+  font-size: 12px;
+  line-height: 1.35;
+  color: var(--muted);
 }
 
 /* Dark CTA Card */
@@ -2160,11 +2186,42 @@ select.form-control {
   }
 
   .hero-stage-inner {
-    padding: 30px 20px 32px;
+    padding: 40px 20px 42px;
   }
 
   .hero-copy {
     max-width: none;
+  }
+
+  .hero-subtext {
+    display: none;
+  }
+
+  .trust-ribbon {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .trust-ribbon-item {
+    padding: 12px 12px;
+    border-right: 1px solid var(--border-subtle);
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .trust-ribbon-item:nth-child(2n) {
+    border-right: none;
+  }
+
+  .trust-ribbon-item:nth-child(3),
+  .trust-ribbon-item:nth-child(4) {
+    border-bottom: none;
+  }
+
+  .trust-ribbon-value {
+    font-size: 13.5px;
+  }
+
+  .trust-ribbon-label {
+    font-size: 11.5px;
   }
 
   .hero-bg-photo {
@@ -2190,7 +2247,7 @@ select.form-control {
 
   .hero-stage-card h1 {
     font-size: clamp(25px, 7vw, 32px);
-    margin-bottom: 10px;
+    margin-bottom: 18px;
   }
 
   .hero-subtext {
@@ -2206,15 +2263,6 @@ select.form-control {
   .hero-cta-group .btn {
     padding: 9px 15px;
     font-size: 13.5px;
-  }
-
-  .hero-trust-list {
-    margin-top: 16px;
-    gap: 6px 14px;
-  }
-
-  .hero-trust-item {
-    font-size: 12px;
   }
 
   .dark-cta {

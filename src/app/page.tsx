@@ -35,6 +35,25 @@ export default async function HomePage() {
     <>
       <HeroStage heroMedia={heroMedia} />
 
+      {/* Trust proof ribbon directly below hero */}
+      <section className="trust-ribbon-section" aria-label="Verified operational highlights">
+        <div className="container">
+          <div className="trust-ribbon">
+            {COMPANY.metrics.heroTrust.map((item) => (
+              <div key={item.label} className="trust-ribbon-item">
+                <span className="trust-ribbon-check" aria-hidden="true">
+                  &#10003;
+                </span>
+                <div>
+                  <strong className="trust-ribbon-value tabular-nums">{item.value}</strong>
+                  <span className="trust-ribbon-label">{item.label}</span>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Streamlined Dark Operational CTA Break */}
       <section className="cta-card-section" aria-label="Call to action">
         <div className="container">

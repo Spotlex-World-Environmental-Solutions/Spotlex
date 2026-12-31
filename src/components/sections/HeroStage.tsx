@@ -16,8 +16,8 @@ export function HeroStage({ heroMedia }: HeroStageProps) {
         </span>
         <h1>{COMPANY.tagline}</h1>
         <p className="hero-subtext">
-          Inspection-ready, pest-free, and environmentally compliant spaces—delivered with 24-hour
-          site scoping and transparent portal tracking.
+          Clean, compliant, pest-free facilities across Jos and Plateau State—scoped in 24 hours and
+          tracked in your client portal.
         </p>
 
         <div className="hero-cta-group">
@@ -27,17 +27,6 @@ export function HeroStage({ heroMedia }: HeroStageProps) {
           <Link href="/services" className="btn btn-outline">
             Explore Services
           </Link>
-        </div>
-
-        <div className="hero-trust-list" aria-label="Verified operational highlights">
-          {COMPANY.metrics.heroTrust.map((item) => (
-            <span key={item.label} className="hero-trust-item tabular-nums">
-              <span className="hero-trust-check" aria-hidden="true">
-                &#10003;
-              </span>
-              {item.value} {item.label}
-            </span>
-          ))}
         </div>
       </div>
     </CollapsibleHeroCard>
