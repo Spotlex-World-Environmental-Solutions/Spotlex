@@ -80,10 +80,8 @@ export default function CoveragePage() {
                     <span className="service-icon-chip">
                       <MapPinIcon size={20} />
                     </span>
-                    <span className="service-tag" style={{ marginBottom: 0 }}>
-                      {item.cadence}
-                    </span>
                   </div>
+                  <span className="service-tag">{item.cadence}</span>
                   <h2>{item.zone}</h2>
                   <p>{item.notes}</p>
                 </div>

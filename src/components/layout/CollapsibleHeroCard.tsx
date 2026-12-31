@@ -1,14 +1,15 @@
 'use client';
 
+import Image from 'next/image';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 
 interface CollapsibleHeroCardProps {
-  hasFramedPadding?: boolean;
+  backgroundImage?: { src: string };
   children: ReactNode;
 }
 
 export function CollapsibleHeroCard({
-  hasFramedPadding = true,
+  backgroundImage,
   children,
 }: CollapsibleHeroCardProps) {
   const trackRef = useRef<HTMLElement>(null);
@@ -135,12 +136,21 @@ export function CollapsibleHeroCard({
           inert={heroHidden || undefined}
           aria-hidden={heroHidden || undefined}
         >
-          <div className="hero-bg-layer" aria-hidden="true" />
+          <div className="hero-bg-layer" aria-hidden="true">
+            {backgroundImage && (
+              <Image
+                src={backgroundImage.src}
+                alt=""
+                fill
+                priority
+                sizes="(max-width: 720px) 100vw, 1280px"
+                className="hero-bg-photo"
+              />
+            )}
+            {backgroundImage && <div className="hero-bg-scrim" />}
+          </div>
 
-          <div
-            ref={innerRef}
-            className={`hero-stage-inner ${hasFramedPadding ? 'has-framed-media' : ''}`}
-          >
+          <div ref={innerRef} className="hero-stage-inner">
             {children}
           </div>
 
