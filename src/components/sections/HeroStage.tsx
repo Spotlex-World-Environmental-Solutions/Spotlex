@@ -6,14 +6,13 @@ import { CollapsibleHeroCard } from '@/components/layout/CollapsibleHeroCard';
 
 interface HeroStageProps {
   heroMedia: MediaAsset;
-  backdropMedia: MediaAsset;
 }
 
-export function HeroStage({ heroMedia, backdropMedia }: HeroStageProps) {
+export function HeroStage({ heroMedia }: HeroStageProps) {
   const isCutoutMode = heroMedia.exists && heroMedia.isTransparentCapable;
 
   return (
-    <CollapsibleHeroCard backdropSrc={backdropMedia.src} hasFramedPadding={!isCutoutMode}>
+    <CollapsibleHeroCard hasFramedPadding={!isCutoutMode}>
       <div className={`hero-grid ${!isCutoutMode ? 'is-framed' : ''}`}>
         <div className="hero-copy">
           <span className="hero-eyebrow">

@@ -78,18 +78,6 @@ export const MEDIA_MANIFEST: Record<string, MediaSpec> = {
     height: 900,
     alt: 'Spotlex World uniformed environmental technicians and field equipment',
   },
-  heroBackdrop: {
-    candidates: expandExtensions([
-      '/images/hero/hero-backdrop',
-      '/images/hero/backdrop',
-      '/images/hero/bg',
-    ]),
-    fallbackUrl:
-      'https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1600&q=75',
-    width: 1600,
-    height: 900,
-    alt: 'Clean thriving green landscape representing sustainable environmental management',
-  },
   authorFemi: {
     candidates: expandExtensions([
       '/images/authors/femi-kinrin',

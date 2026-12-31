@@ -1,16 +1,13 @@
 'use client';
 
-import Image from 'next/image';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 
 interface CollapsibleHeroCardProps {
-  backdropSrc: string;
   hasFramedPadding?: boolean;
   children: ReactNode;
 }
 
 export function CollapsibleHeroCard({
-  backdropSrc,
   hasFramedPadding = true,
   children,
 }: CollapsibleHeroCardProps) {
@@ -138,18 +135,7 @@ export function CollapsibleHeroCard({
           inert={heroHidden || undefined}
           aria-hidden={heroHidden || undefined}
         >
-          <div className="hero-bg-layer" aria-hidden="true">
-            <div className="hero-bg-photo">
-              <Image
-                src={backdropSrc}
-                alt=""
-                fill
-                sizes="100vw"
-                style={{ objectFit: 'cover' }}
-              />
-            </div>
-            <div className="hero-bg-grid" />
-          </div>
+          <div className="hero-bg-layer" aria-hidden="true" />
 
           <div
             ref={innerRef}

@@ -27,14 +27,13 @@ const CCC_ICONS = [
 
 export default async function HomePage() {
   const heroMedia = resolveMediaSlot('heroCutout');
-  const backdropMedia = resolveMediaSlot('heroBackdrop');
   const historyMedia = resolveMediaSlot('aboutStewardship');
   const authorMedia = resolveMediaSlot('authorFemi');
   const posts = (await getAllBlogPosts()).slice(0, 4);
 
   return (
     <>
-      <HeroStage heroMedia={heroMedia} backdropMedia={backdropMedia} />
+      <HeroStage heroMedia={heroMedia} />
 
       {/* Streamlined Dark Operational CTA Break */}
       <section className="cta-card-section" aria-label="Call to action">

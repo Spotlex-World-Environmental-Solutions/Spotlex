@@ -1,6 +1,5 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { resolveMediaSlot } from '@/lib/media';
 import { CollapsibleHeroCard } from '@/components/layout/CollapsibleHeroCard';
 
 export interface BreadcrumbItem {
@@ -37,10 +36,8 @@ export function SubpageHero({
   primaryCta,
   secondaryCta,
 }: SubpageHeroProps) {
-  const backdropMedia = resolveMediaSlot('heroBackdrop');
-
   return (
-    <CollapsibleHeroCard backdropSrc={backdropMedia.src} hasFramedPadding>
+    <CollapsibleHeroCard hasFramedPadding>
       <div className={image ? 'subpage-hero-grid' : 'subpage-hero-single'}>
         <div>
           <nav className="breadcrumbs" aria-label="Breadcrumb">
